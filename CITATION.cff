@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "GreenProcure"
+type: software
+authors:
+  - family-names: Sposato
+    given-names: Robert Gennaro
+    affiliation: "Institute of Networked and Embedded Systems, Universität Klagenfurt, Austria"
+  - family-names: Elmenreich
+    given-names: Wilfried
+    affiliation: "Institute of Networked and Embedded Systems, Universität Klagenfurt, Austria"
+license: MIT
+keywords:
+  - public procurement
+  - carbon footprint
+  - ABC analysis
+  - XYZ analysis
+  - CPV
+  - language model
+references:
+  - type: dataset
+    title: "Greenprocure Austria Dataset"
+    version: "1.3"
+    repository-code: "https://github.com/smartgrids-aau/Greenprocure-Austria-Dataset"
+    authors:
+      - name: "Institute of Networked and Embedded Systems, Universität Klagenfurt"
+preferred-citation:
+  type: article
+  title: "Language-Model-Assisted Estimation of the CO2 Footprint of Municipal Procurement: A Pipeline Applied to the Purchase Ledgers of Two Austrian Municipalities"
+  authors:
+    - family-names: Sposato
+      given-names: Robert Gennaro
+    - family-names: Elmenreich
+      given-names: Wilfried

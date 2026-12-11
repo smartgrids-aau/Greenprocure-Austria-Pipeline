@@ -1,0 +1,659 @@
+{
+  "Text": {
+    "category_0001": [
+      "variant_0001",
+      "variant_0002",
+      "variant_0003",
+      "variant_0003",
+      "variant_0004",
+      "variant_0005"
+    ],
+    "category_0002": [
+      "variant_0006",
+      "variant_0007"
+    ],
+    "category_0003": {
+      "variants": [
+        "variant_0008",
+        "variant_0009",
+        "variant_0010",
+        "variant_0011",
+        "variant_0012"
+      ],
+      "weak_variants": [
+        "variant_0013",
+        "variant_0014"
+      ],
+      "exclude": [
+        "variant_0015"
+      ]
+    },
+    "category_0004": [
+      "variant_0016",
+      "variant_0016"
+    ],
+    "category_0005": [
+      "variant_0017"
+    ],
+    "category_0006": [
+      "variant_0018"
+    ],
+    "category_0007": [
+      "variant_0019"
+    ],
+    "category_0008": [
+      "variant_0020"
+    ],
+    "category_0009": [
+      "variant_0021"
+    ],
+    "category_0010": [
+      "variant_0022",
+      "variant_0023",
+      "variant_0024",
+      "variant_0025",
+      "variant_0026"
+    ],
+    "category_0011": [
+      "variant_0027",
+      "variant_0028"
+    ],
+    "category_0012": [
+      "variant_0029"
+    ],
+    "category_0013": [
+      "variant_0030",
+      "variant_0031",
+      "variant_0031",
+      "variant_0030",
+      "variant_0032",
+      "variant_0033",
+      "variant_0034"
+    ],
+    "category_0014": [
+      "variant_0035"
+    ],
+    "category_0015": [
+      "variant_0036",
+      "variant_0037",
+      "variant_0038",
+      "variant_0039",
+      "variant_0040",
+      "variant_0037"
+    ],
+    "category_0016": [
+      "variant_0041"
+    ],
+    "category_0017": [
+      "variant_0042",
+      "variant_0043",
+      "variant_0044",
+      "variant_0045",
+      "variant_0046",
+      "variant_0047"
+    ],
+    "category_0018": [
+      "variant_0048"
+    ],
+    "category_0019": [
+      "variant_0049"
+    ],
+    "category_0020": [
+      "variant_0050",
+      "variant_0051"
+    ],
+    "category_0021": [
+      "variant_0052"
+    ],
+    "category_0022": [
+      "variant_0053",
+      "variant_0054"
+    ],
+    "category_0023": [
+      "variant_0055",
+      "variant_0056"
+    ],
+    "category_0024": [
+      "variant_0057",
+      "variant_0058",
+      "variant_0059",
+      "variant_0060",
+      "variant_0061"
+    ],
+    "category_0025": [
+      "variant_0062"
+    ],
+    "category_0026": [
+      "variant_0063",
+      "variant_0064",
+      "variant_0065",
+      "variant_0066",
+      "variant_0067",
+      "variant_0068",
+      "variant_0069"
+    ],
+    "category_0027": [
+      "variant_0070",
+      "variant_0071"
+    ],
+    "category_0028": [
+      "variant_0072"
+    ],
+    "category_0029": [
+      "variant_0073",
+      "variant_0074",
+      "variant_0075",
+      "variant_0076"
+    ],
+    "category_0030": {
+      "variants": [
+        "variant_0077",
+        "variant_0078",
+        "variant_0079",
+        "variant_0080",
+        "variant_0081",
+        "variant_0082"
+      ],
+      "weak_variants": [
+        "variant_0083"
+      ],
+      "exclude": [
+        "variant_0084"
+      ]
+    },
+    "category_0031": [
+      "variant_0085"
+    ],
+    "category_0032": [
+      "variant_0086"
+    ],
+    "category_0033": [
+      "variant_0087"
+    ],
+    "category_0034": [
+      "variant_0088",
+      "variant_0088",
+      "variant_0089",
+      "variant_0088",
+      "variant_0090",
+      "variant_0091",
+      "variant_0092",
+      "variant_0093"
+    ],
+    "category_0035": [
+      "variant_0094"
+    ],
+    "category_0036": [
+      "variant_0095"
+    ],
+    "category_0037": [
+      "variant_0096"
+    ],
+    "category_0038": [
+      "variant_0097"
+    ],
+    "category_0039": [
+      "variant_0098",
+      "variant_0098"
+    ],
+    "category_0040": [
+      "variant_0099"
+    ],
+    "category_0041": [
+      "variant_0100",
+      "variant_0101",
+      "variant_0102",
+      "variant_0103",
+      "variant_0104",
+      "variant_0104"
+    ],
+    "category_0042": [
+      "variant_0105",
+      "variant_0106"
+    ],
+    "category_0043": [
+      "variant_0107",
+      "variant_0108",
+      "variant_0109"
+    ],
+    "category_0044": [
+      "variant_0110"
+    ],
+    "category_0045": [
+      "variant_0111"
+    ],
+    "category_0046": [
+      "variant_0112"
+    ],
+    "category_0047": [
+      "variant_0113"
+    ],
+    "category_0048": [
+      "variant_0114"
+    ],
+    "category_0049": [
+      "variant_0115"
+    ],
+    "category_0050": [
+      "variant_0116"
+    ],
+    "category_0051": [
+      "variant_0117",
+      "variant_0118",
+      "variant_0119",
+      "variant_0120"
+    ],
+    "category_0052": [
+      "variant_0121"
+    ],
+    "category_0053": [
+      "variant_0122"
+    ],
+    "category_0054": [
+      "variant_0123"
+    ],
+    "category_0055": [
+      "variant_0124",
+      "variant_0125"
+    ],
+    "category_0056": [
+      "variant_0126",
+      "variant_0127"
+    ],
+    "category_0057": [
+      "variant_0128"
+    ],
+    "category_0058": [
+      "variant_0129"
+    ],
+    "category_0059": [
+      "variant_0130"
+    ],
+    "category_0060": [
+      "variant_0131",
+      "variant_0132"
+    ],
+    "category_0061": [
+      "variant_0133"
+    ],
+    "category_0062": [
+      "variant_0134",
+      "variant_0135",
+      "variant_0136"
+    ],
+    "category_0063": [
+      "variant_0137"
+    ],
+    "category_0064": [
+      "variant_0138"
+    ],
+    "category_0065": [
+      "variant_0139",
+      "variant_0140",
+      "variant_0141",
+      "variant_0142",
+      "variant_0143",
+      "variant_0144",
+      "variant_0145",
+      "variant_0146",
+      "variant_0147"
+    ],
+    "category_0066": [
+      "variant_0148"
+    ],
+    "category_0067": [
+      "variant_0149"
+    ],
+    "category_0068": [
+      "variant_0150"
+    ],
+    "category_0069": [
+      "variant_0151"
+    ],
+    "category_0070": [
+      "variant_0152",
+      "variant_0152",
+      "variant_0153",
+      "variant_0154",
+      "variant_0155",
+      "variant_0156",
+      "variant_0157",
+      "variant_0158",
+      "variant_0159",
+      "variant_0160",
+      "variant_0161",
+      "variant_0162",
+      "variant_0163",
+      "variant_0164",
+      "variant_0165",
+      "variant_0166",
+      "variant_0167",
+      "variant_0168",
+      "variant_0169"
+    ],
+    "category_0071": [
+      "variant_0170"
+    ],
+    "category_0072": [
+      "variant_0171",
+      "variant_0172",
+      "variant_0173",
+      "variant_0174",
+      "variant_0175"
+    ],
+    "category_0073": [
+      "variant_0176",
+      "variant_0177",
+      "variant_0178",
+      "variant_0179",
+      "variant_0180"
+    ],
+    "category_0074": [
+      "variant_0181"
+    ],
+    "category_0075": [
+      "variant_0182",
+      "variant_0183"
+    ],
+    "category_0076": [
+      "variant_0184"
+    ],
+    "category_0077": [
+      "variant_0185",
+      "variant_0186",
+      "variant_0187",
+      "variant_0188"
+    ],
+    "category_0078": [
+      "variant_0189"
+    ],
+    "category_0079": [
+      "variant_0190"
+    ],
+    "category_0080": [
+      "variant_0191"
+    ],
+    "category_0081": [
+      "variant_0192"
+    ],
+    "category_0082": [
+      "variant_0193"
+    ],
+    "category_0083": [
+      "variant_0194"
+    ],
+    "category_0084": [
+      "variant_0195"
+    ],
+    "category_0085": [
+      "variant_0196"
+    ],
+    "category_0086": [
+      "variant_0197"
+    ],
+    "category_0087": [
+      "variant_0198",
+      "variant_0199"
+    ],
+    "category_0088": [
+      "variant_0200",
+      "variant_0201"
+    ],
+    "category_0089": [
+      "variant_0202",
+      "variant_0203",
+      "variant_0204",
+      "variant_0205",
+      "variant_0206",
+      "variant_0207"
+    ],
+    "category_0090": [
+      "variant_0208"
+    ],
+    "category_0091": [
+      "variant_0209"
+    ],
+    "category_0092": {
+      "weak_variants": [
+        "variant_0210"
+      ],
+      "exclude": [
+        "variant_0211",
+        "variant_0212",
+        "variant_0213"
+      ]
+    },
+    "category_0093": [
+      "variant_0214",
+      "variant_0215"
+    ],
+    "category_0094": [
+      "variant_0216"
+    ],
+    "category_0095": [
+      "variant_0217"
+    ],
+    "category_0096": [
+      "variant_0218"
+    ],
+    "category_0097": [
+      "variant_0219"
+    ],
+    "category_0098": [
+      "variant_0220"
+    ],
+    "category_0099": [
+      "variant_0221",
+      "variant_0222"
+    ],
+    "category_0100": [
+      "variant_0145"
+    ],
+    "category_0101": [
+      "variant_0223"
+    ],
+    "category_0102": [
+      "variant_0224"
+    ],
+    "category_0103": [
+      "variant_0225"
+    ],
+    "category_0104": [
+      "variant_0226"
+    ],
+    "category_0105": [
+      "variant_0227"
+    ],
+    "category_0106": [
+      "variant_0228"
+    ],
+    "category_0107": [
+      "variant_0229",
+      "variant_0230"
+    ],
+    "category_0108": [
+      "variant_0231",
+      "variant_0232"
+    ],
+    "category_0109": [
+      "variant_0233"
+    ],
+    "category_0110": [
+      "variant_0234",
+      "variant_0235",
+      "variant_0236"
+    ],
+    "category_0111": [
+      "variant_0237"
+    ],
+    "category_0112": [
+      "variant_0238",
+      "variant_0239",
+      "variant_0240"
+    ],
+    "category_0113": [
+      "variant_0241"
+    ],
+    "category_0114": [
+      "variant_0242"
+    ],
+    "category_0115": [
+      "variant_0243"
+    ],
+    "category_0116": [
+      "variant_0244",
+      "variant_0245"
+    ],
+    "category_0117": [
+      "variant_0246"
+    ],
+    "category_0118": [
+      "variant_0247"
+    ],
+    "category_0119": [
+      "variant_0248"
+    ],
+    "category_0120": [
+      "variant_0249",
+      "variant_0250",
+      "variant_0251",
+      "variant_0252",
+      "variant_0253"
+    ],
+    "category_0121": [
+      "variant_0254"
+    ],
+    "category_0122": [
+      "variant_0255"
+    ],
+    "category_0123": [
+      "variant_0256"
+    ],
+    "category_0124": [
+      "variant_0257"
+    ],
+    "category_0125": [
+      "variant_0258"
+    ],
+    "category_0126": [
+      "variant_0259"
+    ],
+    "category_0127": [
+      "variant_0260",
+      "variant_0261"
+    ],
+    "category_0128": [
+      "variant_0262"
+    ],
+    "category_0129": [
+      "variant_0263"
+    ],
+    "category_0130": [
+      "variant_0264"
+    ],
+    "category_0131": [
+      "variant_0265"
+    ],
+    "category_0132": [
+      "variant_0266",
+      "variant_0267"
+    ],
+    "category_0133": [
+      "variant_0268"
+    ],
+    "category_0134": [
+      "variant_0269",
+      "variant_0270"
+    ],
+    "category_0135": [
+      "variant_0271"
+    ],
+    "category_0136": [
+      "variant_0272"
+    ],
+    "category_0137": [
+      "variant_0273"
+    ],
+    "category_0138": [
+      "variant_0274",
+      "variant_0275"
+    ],
+    "category_0139": [
+      "variant_0276"
+    ],
+    "category_0140": [
+      "variant_0277"
+    ],
+    "category_0141": [
+      "variant_0278"
+    ],
+    "category_0142": [
+      "variant_0279",
+      "variant_0280"
+    ],
+    "category_0143": [
+      "variant_0281"
+    ],
+    "category_0144": [
+      "variant_0282",
+      "variant_0283"
+    ],
+    "category_0145": [
+      "variant_0284"
+    ],
+    "category_0146": [
+      "variant_0285",
+      "variant_0286",
+      "variant_0287",
+      "variant_0288"
+    ],
+    "category_0147": [
+      "variant_0289",
+      "variant_0290"
+    ],
+    "category_0148": [
+      "variant_0291"
+    ],
+    "category_0149": [
+      "variant_0292"
+    ],
+    "category_0150": [
+      "variant_0293"
+    ],
+    "category_0151": [
+      "variant_0294"
+    ],
+    "category_0152": [
+      "variant_0295"
+    ],
+    "category_0153": [
+      "variant_0296"
+    ],
+    "category_0154": [
+      "variant_0297",
+      "variant_0298"
+    ],
+    "category_0155": [
+      "variant_0299"
+    ],
+    "category_0156": [
+      "variant_0300"
+    ],
+    "category_0157": [
+      "variant_0301",
+      "variant_0302",
+      "variant_0303",
+      "variant_0304",
+      "variant_0305",
+      "variant_0306",
+      "variant_0306"
+    ],
+    "category_0158": [
+      "variant_0216"
+    ],
+    "category_0159": [
+      "variant_0307",
+      "variant_0308"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Hand-made durability decisions, applied on top of cpv_durability.json by pipeline/item_type.py. Never written by the curator. Example entries only.",
+  "entries": {
+    "38421100-3": {
+      "durability": "capital_good",
+      "label": "Wasserzähler",
+      "note": "reason for the decision"
+    },
+    "31712341-2": {
+      "durability": "capital_good",
+      "label": "Leuchtdioden",
+      "note": "reason for the decision"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*.xlsx
+
+# Generated output; the two caches of model answers are part of the release
+Output/*
+!Output/.cpv_cache.json
+!Output/.co2_bridge_cache.json
+*.log
+*.bak
+
+# Data: the municipal ledgers come from the public data set (see README) and
+# the licensed ecoinvent export is never included.
+dataset-pipeline/Municipality*.xlsx
+dataset-pipeline/ecoinvent_cumulative_lcia.xlsx

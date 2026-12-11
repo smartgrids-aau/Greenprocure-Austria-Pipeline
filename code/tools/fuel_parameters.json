@@ -1,0 +1,88 @@
+{
+  "_about": "Parameters of the fuel estimate (T16.1b). Sources: reviews/fuel_sources.md (T15.1). Prices P1 = EC Weekly Oil Bulletin, AT prices with taxes, yearly mean of weekly values, EUR per litre gross. Factors F1 = Umweltbundesamt REP-0888 (Datenstand 2023), direct + upstream, kg CO2e per purchase unit, GWP100, biogenic CO2 excluded.",
+  "price_eur_per_l": {
+    "petrol": {
+      "2018": 1.264,
+      "2019": 1.238,
+      "2020": 1.084,
+      "2021": 1.283,
+      "2022": 1.728
+    },
+    "diesel": {
+      "2018": 1.223,
+      "2019": 1.206,
+      "2020": 1.05,
+      "2021": 1.237,
+      "2022": 1.82
+    },
+    "heating_oil": {
+      "2018": 0.804,
+      "2019": 0.792,
+      "2020": 0.609,
+      "2021": 0.75,
+      "2022": 1.419
+    }
+  },
+  "factor_kg_co2e_per_unit": {
+    "diesel": {
+      "unit": "l",
+      "value": 3.255,
+      "direct": 2.5,
+      "upstream": 0.745,
+      "src": "F1 Table 7, diesel incl. biofuel blend (6.6 % vol.)"
+    },
+    "petrol": {
+      "unit": "l",
+      "value": 2.798,
+      "direct": 2.242,
+      "upstream": 0.556,
+      "src": "F1 Table 7, petrol incl. biofuel blend (5.2 % vol.)"
+    },
+    "heating_oil": {
+      "unit": "l",
+      "value": 3.401,
+      "direct": 2.679,
+      "upstream": 0.732,
+      "src": "F1 Table 1, heating oil extra light"
+    },
+    "pellets": {
+      "unit": "kg",
+      "value": 0.125,
+      "direct": 0.024,
+      "upstream": 0.101,
+      "src": "F1 Table 1, pellets (biogenic CO2 excluded)"
+    },
+    "lpg": {
+      "unit": "kg",
+      "value": 4.01,
+      "direct": 2.959,
+      "upstream": 1.05,
+      "src": "F1 Table 1, LPG 231+82 g/kWh x 12.81 kWh/kg"
+    }
+  },
+  "factor_fossil_kg_co2e_per_l": {
+    "diesel": 3.381,
+    "petrol": 2.887,
+    "src": "F1 Table 7, fossil (sensitivity)"
+  },
+  "factor_rep0989_g_per_kwh": {
+    "diesel": 325,
+    "petrol": 319,
+    "heating_oil": 342,
+    "src": "REP-0989 (Datenstand 2025), Tables 1 and 7 (sensitivity; energy per litre kept from F1)"
+  },
+  "energy_kwh_per_l": {
+    "diesel": 9.803,
+    "petrol": 8.558,
+    "heating_oil": 9.887
+  },
+  "lpg_price_eur_per_kg": {
+    "value": 1.6,
+    "src": "no collected source; rough assumption for bottled propane/butane, used only for EUR 192 in total (all in A, none in B), effect about 0.5 t"
+  },
+  "card_fee_max_share": 0.02,
+  "alkylate_price_eur_per_l": {
+    "value": 3.5,
+    "src": "ledger A: 'Motorsägensprit 200L Fass' EUR 700.39 and a 200 l drum of Aspen EUR 702.00, i.e. 3.50 EUR/l gross; used for ready-mixed alkylate fuel without stated litres (T8.6). Factor as petrol per litre."
+  }
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "re": "2013|2018|2019|2020|2021|2022|2026|2018--2022",
+  "kind": "year",
+  "why": "calendar year or IPCC report year"
+ },
+ {
+  "re": "3\\.8|3\\.9|0\\.9|2\\.0",
+  "context": "ecoinvent|version|bw2|v3|LCIA|implementation",
+  "kind": "label",
+  "why": "software or database version"
+ },
+ {
+  "re": "100",
+  "context": "GWP100|years|wrought|polyester fibre|latex|cast iron|chloride|sodium|polyethylene",
+  "kind": "method",
+  "why": "GWP100 horizon or a 100 % composition"
+ },
+ {
+  "re": "21",
+  "context": "21 October",
+  "kind": "label",
+  "why": "date of the working run"
+ },
+ {
+  "re": "80",
+  "context": "80~\\\\%|80 \\\\%|80/15/5",
+  "kind": "method",
+  "why": "80 % concentration threshold / common 80/15/5 split"
+ },
+ {
+  "re": "15",
+  "context": "80/15/5",
+  "kind": "method",
+  "why": "common 80/15/5 split"
+ },
+ {
+  "re": "50|30\\.9|19\\.1|80\\.9|0\\.5",
+  "context": "class|boundar|A=|CV|50~\\\\%",
+  "kind": "method",
+  "why": "ABC boundaries A=0.5 and golden ratio; XYZ CV thresholds 0.5 and 1"
+ },
+ {
+  "re": "19|18",
+  "context": "million tonnes|Austrian public procurement",
+  "kind": "literature",
+  "why": "introduction, cited source"
+ },
+ {
+  "re": "56|44",
+  "context": "previous study",
+  "kind": "P1",
+  "why": "concept study (paper/p1_concept_paper.pdf)"
+ },
+ {
+  "re": "54",
+  "context": "green public procurement",
+  "kind": "literature",
+  "why": "introduction, cited source"
+ },
+ {
+  "re": "57\\.3",
+  "context": "Machine learning",
+  "kind": "literature",
+  "why": "introduction, cited source"
+ },
+ {
+  "re": "30|8",
+  "context": "qwen3|30 billion|4-bit|Claude",
+  "kind": "label",
+  "why": "model name / parameter count"
+ },
+ {
+  "re": "20|10|1\\.1|1\\.20|1\\.10",
+  "context": "grossed up|reduced rate|factors 1\\.2|raised by|1\\.20 and 1\\.10",
+  "kind": "method",
+  "why": "VAT rates of B's gross-up (20 %, 10 %)"
+ },
+ {
+  "re": "24\\.40|60|4,000",
+  "context": "such as",
+  "kind": "example",
+  "why": "examples of stated quantities (method text)"
+ },
+ {
+  "re": "6|7|8",
+  "context": "subsubsection\\*\\{Step",
+  "kind": "label",
+  "why": "step number"
+ },
+ {
+  "re": "09",
+  "context": "division 09",
+  "kind": "label",
+  "why": "CPV division"
+ },
+ {
+  "re": "30|60|10|1,050|33--45|6|26\\.9",
+  "context": "Ornamental plants are|flocculant|1,050|polyaluminium chloride as a solution",
+  "kind": "lca",
+  "why": "composition assumptions in cpv_lca_overrides.xlsx notes (review 2026-10-02)"
+ },
+ {
+  "re": "33--45|7--10|10|22|11|14",
+  "context": "active content of the flocculants",
+  "kind": "lca",
+  "why": "flocculant sensitivity (static: flocRangeFactor, pacRangeFactor)"
+ },
+ {
+  "re": "23",
+  "context": "23 to 40",
+  "kind": "P1",
+  "why": "group sizes of the concept study"
+ },
+ {
+  "re": "59|15",
+  "context": "about EUR~59k",
+  "kind": "draft note",
+  "why": "Note decided 28 Oct; final value noCpvApproxA/B"
+ },
+ {
+  "re": "8",
+  "context": "within about 8",
+  "kind": "fuel",
+  "why": "see fuelPriceDevTwentyTwo"
+ },
+ {
+  "re": "1,734,245|465,733|261,355|83,700|1,472,890|382,034|654,238|213,263|44\\.4|55\\.8|280\\.3|104\\.9|40\\.2|19\\.7|320\\.5|124\\.6|110\\.4|87\\.0|116\\.6|7\\.7|6\\.4|8\\.7|20|10|23",
+  "context": ".",
+  "file": "comparison",
+  "kind": "P1",
+  "why": "concept study value (comparison_section.tex: fixed, from paper/p1_concept_paper.pdf)"
+ },
+ {
+  "re": "[1-9]",
+  "context": "subsubsection\\*\\{Step",
+  "kind": "label",
+  "why": "step number"
+ },
+ {
+  "re": "3",
+  "context": "scope~3",
+  "kind": "label",
+  "why": "GHG Protocol scope 3"
+ },
+ {
+  "re": "4",
+  "context": "4-bit",
+  "kind": "label",
+  "why": "quantisation"
+ },
+ {
+  "re": "3",
+  "context": "m\\$\\^3",
+  "kind": "label",
+  "why": "unit exponent"
+ },
+ {
+  "re": "40|28|9",
+  "context": "polyacrylamide",
+  "kind": "lca",
+  "why": "composition assumptions in cpv_lca_overrides.xlsx notes (review 2026-10-02)"
+ },
+ {
+  "re": "1",
+  "context": "0\\.5<\\\\mathrm\\{CV\\}\\\\le 1",
+  "kind": "method",
+  "why": "XYZ threshold"
+ },
+ {
+  "re": "40",
+  "context": "23 to 40",
+  "kind": "P1",
+  "why": "group sizes of the concept study"
+ },
+ {
+  "re": "28",
+  "context": "28 October",
+  "kind": "label",
+  "why": "decision date"
+ },
+ {
+  "re": "5",
+  "context": "80/15/5",
+  "kind": "method",
+  "why": "common 80/15/5 split"
+ },
+ {
+  "re": "1",
+  "context": "less than 1~",
+  "kind": "draft note",
+  "why": "public-dataset test (reviews/public_dataset_test.md); the final run is on the public data set, the Note goes"
+ }
+]

@@ -1,0 +1,721 @@
+{
+ "Text": {
+  "Wasserzähler": [
+   "Stromzähler",
+   "Neuzähler",
+   "Wasserzähler",
+   "wasserzähler",
+   "Austauschzähler",
+   "Tauschzähler"
+  ],
+  "Armaturen": [
+   "Druckminderer",
+   "Durchlaufventil"
+  ],
+  "LED-Leuchtmittel": {
+   "variants": [
+    "LED ",
+    "Led-Lampen",
+    "LED-",
+    "Lichterkette",
+    "Teelichter-E"
+   ],
+   "weak_variants": [
+    "Lampe",
+    "Leucht"
+   ],
+   "exclude": [
+    "Batterie"
+   ]
+  },
+  "Bewegungsmelder": [
+   "Bewegungsmelder",
+   "bewegungsmelder"
+  ],
+  "Geschirrspüler": [
+   "Geschirrspüler"
+  ],
+  "Gutscheine": [
+   "Gutscheine"
+  ],
+  "Montagekleber": [
+   "Montagekleber"
+  ],
+  "Sicherheitskleber": [
+   "Sicherheitskleber"
+  ],
+  "Feuerwehrhelm": [
+   "Feuerwehrhelm"
+  ],
+  "Klebstoff": [
+   "Superkleber",
+   "Klebestifte",
+   "Klebesticks",
+   "Uhu",
+   "Allroundleim"
+  ],
+  "Stempel": [
+   "Stempel ",
+   "Datumsstempel"
+  ],
+  "Stempelkissen": [
+   "Stempelk"
+  ],
+  "Bücher": [
+   "Bücher",
+   "Buch",
+   "buch",
+   "bücher",
+   "einfach musikalisch",
+   "Grundlagen der Mathematik",
+   "Bausteine "
+  ],
+  "Gabelhubwagen": [
+   "Gabelhubwagen"
+  ],
+  "Desinfektionsmittel": [
+   "Desinfektionsmittel",
+   "Desinfektionsm",
+   "Händedesinfektion",
+   "Desinfekt",
+   "Toilettenöl",
+   "desinfektionsm"
+  ],
+  "Geschenke": [
+   "Geschenk"
+  ],
+  "Geschirrspülmittel": [
+   "Spülmittel",
+   "Klarspüler",
+   "Klarpüler",
+   "Gläserrein",
+   "Glanztrockner",
+   "Clin Citrus"
+  ],
+  "Genol": [
+   "Genol"
+  ],
+  "Einsatzbluse": [
+   "Einsatzbluse"
+  ],
+  "Einweghandschuhe": [
+   "Einweghandschuhe",
+   "Nitril-Handschuhe"
+  ],
+  "Bastelmaterial": [
+   "Bastelmaterial"
+  ],
+  "Div. f. Gratulationen": [
+   "Gratulationen"
+  ],
+  "Bleichmittel": [
+   "Bleich- u. Oxidationsmittel",
+   "Bleich- und Oxidationsmittel"
+  ],
+  "Auftausalz": [
+   "Auftausalz",
+   "Auftausiedesalz",
+   "Streusalz",
+   "Eisfresser",
+   "Schnee-EX"
+  ],
+  "HeizOel": [
+   "Heizöl"
+  ],
+  "MotorOel": [
+   "Motoröl",
+   "Öl",
+   "Getriebeöl",
+   "Hydrauliköl",
+   "Zweitaktöl",
+   "Kettenöl",
+   "Kettenhaftöl"
+  ],
+  "Styroporsäcke": [
+   "Säcke für Styropor",
+   "Styroporsäcke"
+  ],
+  "Strohballen": [
+   "Strohballen"
+  ],
+  "Toilettenpapier": [
+   "Klopapier",
+   "Toilettenpapier",
+   "WC-Papier",
+   "WC Papier"
+  ],
+  "Müllsäcke": {
+   "variants": [
+    "Abfallsäcke",
+    "Müllsäcke",
+    "Hygienesäcke",
+    "Longopac",
+    "Lpngopac",
+    "Hundekotbeutel"
+   ],
+   "weak_variants": [
+    "Müllb"
+   ],
+   "exclude": [
+    "Broschüre"
+   ]
+  },
+  "Novasol": [
+   "Novasol"
+  ],
+  "Natriumdampflampe": [
+   "Natriumdampflampe"
+  ],
+  "Abdeckband": [
+   "Abdeckband"
+  ],
+  "Akkus": [
+   "Akku",
+   "akku",
+   "akkus",
+   "akku ",
+   "akku-pack",
+   "akku-samsung",
+   "akkubatterien",
+   "Duracel"
+  ],
+  "Injektionsmörtel": [
+   "Injektionsmörtel"
+  ],
+  "Isolierband": [
+   "Isolierband"
+  ],
+  "Edding": [
+   "Edding"
+  ],
+  "Eimer": [
+   "Eimer"
+  ],
+  "Einbaugarnitur": [
+   "Einbaugarn",
+   "einbaugarn"
+  ],
+  "Klarsichthüllen": [
+   "Klarsicht"
+  ],
+  "Ordner, Hüllen und Hefter": [
+   "Aktenhüllen",
+   "Ordner",
+   "Binderücken",
+   "Hefter",
+   "Mappen",
+   "mappen"
+  ],
+  "PE Rohr": [
+   "PE 80 Rohr",
+   "PE Rohr"
+  ],
+  "Markierspray": [
+   "Markierspray",
+   "Markierungsspray",
+   "Makierungsspray"
+  ],
+  "Stahldrahtseil": [
+   "Stahldrahtseil"
+  ],
+  "Stahlseil": [
+   "Stahlseil"
+  ],
+  "Stahlstifte": [
+   "Stahlstifte"
+  ],
+  "Starkstromkabel": [
+   "Starkstromkabel"
+  ],
+  "Steckdosen": [
+   "Steckdose"
+  ],
+  "Stecker": [
+   "Stecker"
+  ],
+  "Papierfilter": [
+   "Papierfilter"
+  ],
+  "Computermäuse": [
+   "Mäuse",
+   "Maus f.",
+   "PC-Mäuse"
+  ],
+  "Mausefalle": [
+   "Mausefalle"
+  ],
+  "Medaillen": [
+   "Medaillen"
+  ],
+  "Messer": [
+   "Messer"
+  ],
+  "Allzweckreiniger": [
+   "Allzweckreiniger",
+   "Bodenreiniger"
+  ],
+  "Klebeband": [
+   "Klebeband",
+   "Tesa"
+  ],
+  "Klebefilz": [
+   "Klebefilz"
+  ],
+  "Klebespachtel": [
+   "Klebespachtel"
+  ],
+  "Kuverts": [
+   "Kuverts"
+  ],
+  "Laminierhüllen": [
+   "Laminierhüllen",
+   "Laminierfolie"
+  ],
+  "Laminiergerät": [
+   "Laminiergerät"
+  ],
+  "Bohrer": [
+   "Bohrer",
+   "Bohrschrauber",
+   "Spiralbohrer"
+  ],
+  "Holzschutz": [
+   "Holzschutz"
+  ],
+  "Holzleim": [
+   "Holzleim"
+  ],
+  "Flockungsmittel": [
+   "Flockungsmittel",
+   "Flockungsmitel",
+   "FlocStar"
+  ],
+  "Polyaluminiumchlorid": [
+   "Polyaluminiumhydroxidchlorid",
+   "Hydroxidchlorid",
+   "Hydroxidchlo",
+   "Poly-Aluminium",
+   "Aluminiumchlorid"
+  ],
+  "Eisen-II-chlorid": [
+   "Eisen-II-chl",
+   "Eisen II Chlorid"
+  ],
+  "Abflussreiniger": [
+   "Abflussreiniger"
+  ],
+  "Abo": [
+   "Abo "
+  ],
+  "Abreißblock": [
+   "Abreißblock"
+  ],
+  "Absperrband": [
+   "Absperrband"
+  ],
+  "Schilder": [
+   "Schild",
+   "schild",
+   "Fahrverbot",
+   "Hausnummer",
+   "Hausnr.",
+   "Ortstaf",
+   "Alutafel",
+   "Wanderwegschild",
+   "Tafeln",
+   "Verkehrszeichen",
+   "Zusatztafel",
+   "Parktaf",
+   "Markierungstaf",
+   "Parkverbot",
+   "Verkehrstafeln",
+   "Sondertafel",
+   "Gefahrentafel",
+   "Ortsbezeichnungstafel",
+   "Hinweistafel"
+  ],
+  "Schlauchwagen": [
+   "Schlauchwagen"
+  ],
+  "Schläuche": [
+   "Schlauch.",
+   "Schlauch,",
+   "Schlauch ",
+   "Schlauch- ",
+   "Schläuche"
+  ],
+  "Bio-Abfallbeutel": [
+   "Bio-Abfallbeutel",
+   "Bioabfallbeutele",
+   "Bioabfallbeutel",
+   "Biobeutel",
+   "Gassibeutel"
+  ],
+  "Schraubdreher": [
+   "Schraubendreher"
+  ],
+  "Gußeisen, Schachtabdeckung": [
+   "Schachtabdeckung",
+   "Straßenkappe"
+  ],
+  "Schraubhaken": [
+   "Schraubhaken"
+  ],
+  "Schrauben": [
+   "Blechschrauben",
+   "Blindnieten",
+   "Schraube",
+   "Verschraubun"
+  ],
+  "Rohrkupplung": [
+   "Rohrkupplung"
+  ],
+  "Rückleitg": [
+   "Rückleitg"
+  ],
+  "Rücksäcke": [
+   "Rücksäcke"
+  ],
+  "Pellets": [
+   "pellet"
+  ],
+  "Splitt": [
+   "splitt"
+  ],
+  "Dünger": [
+   "Dünge"
+  ],
+  "Pinsel": [
+   "Pinsel"
+  ],
+  "Plakate": [
+   "Plakate"
+  ],
+  "Polyfix Schnell-Zement-Mörtel": [
+   "Polyfix Schnell"
+  ],
+  "Putzpapier": [
+   "Putzpapier",
+   "Putztuch"
+  ],
+  "PVC-Artikel": [
+   "PVC",
+   "Druckrohr"
+  ],
+  "Zierpflanzen": {
+   "variants": [
+    "Bepflanzung",
+    "Blumenpflanzen",
+    "Blumenpyramide"
+   ],
+   "weak_variants": [
+    "Blumen"
+   ],
+   "exclude": [
+    "erde",
+    "samen",
+    "zwiebel",
+    "kiste",
+    "kasten",
+    "topf ",
+    "töpfe",
+    "schale",
+    "dünger",
+    "zeitschaltuhr",
+    "weg",
+    "gutschein",
+    "vase",
+    "stütz",
+    "bewirtung",
+    "seide"
+   ]
+  },
+  "Erde": [
+   "Rasenerde",
+   "Pflanzenerde",
+   "Blumenerde",
+   "Graberde",
+   "Humus",
+   "Erde f.",
+   "Erde,"
+  ],
+  "Mulch": [
+   "Mulch"
+  ],
+  "Rasensamen": [
+   "Rasensamen",
+   "Rasenssamen",
+   "Grassamen"
+  ],
+  "Div.f.Alltagsbetrieb": [
+   "Alltagsbetrieb"
+  ],
+  "Rapidglied": [
+   "Rapidglied"
+  ],
+  "Rasenmäher": {
+   "weak_variants": [
+    "Rasenmäher"
+   ],
+   "exclude": [
+    "Treibstoff",
+    "Benzin",
+    "Diesel"
+   ]
+  },
+  "Rechen": [
+   "Rechenbesen"
+  ],
+  "Portogeb.": [
+   "Portogeb"
+  ],
+  "Briefpapier": [
+   "Briefpapier"
+  ],
+  "Korofin": [
+   "Korofin"
+  ],
+  "Frostkoffer": [
+   "Frostkoffer"
+  ],
+  "Frostschaden": [
+   "Frostschaden"
+  ],
+  "Küvettentests": [
+   "Küvetten",
+   "Kvetten"
+  ],
+  "Schutzplanen": [
+   "Schutzplane"
+  ],
+  "Schwimmerschalter": [
+   "Schwimmerschalter"
+  ],
+  "Aluschaufel": [
+   "Aluschaufel"
+  ],
+  "Kindergartenbox": [
+   "Kindergartenbox"
+  ],
+  "Vignetten": [
+   "Vignette"
+  ],
+  "Visitenkarten": [
+   "Visitenkarten"
+  ],
+  "Vliesfiltertüten": [
+   "Vliesfiltertüte",
+   "Vliessäcke"
+  ],
+  "Ameisenbekämpfung": [
+   "Ameisenbekämpfung",
+   "Ameisenfrei"
+  ],
+  "Anzünder": [
+   "Anzünder"
+  ],
+  "Miete Spender": [
+   "Miete Spender"
+  ],
+  "Rasteranbauleuchte": [
+   "Rasteranbauleuchte"
+  ],
+  "Straßenmarkierfarbe": {
+   "variants": [
+    "Straßenmarkierfarbe"
+   ],
+   "weak_variants": [
+    "reaktiv"
+   ],
+   "exclude": [
+    "perlen"
+   ]
+  },
+  "Kunststoff-Schneestangen": [
+   "Kunsstoff-Schneestangen",
+   "Kunststoffschneestangen",
+   "Kunststoff-Schneestangen",
+   "Schneestange Kunststoff",
+   "Teleskopschneestangen"
+  ],
+  "Schneestangen-Bodenhülsen": [
+   "Bodenhülsen"
+  ],
+  "Farbe f. Schneestangen": [
+   "Farbe f. Schneest"
+  ],
+  "Schneestangen": {
+   "weak_variants": [
+    "Schneestangen"
+   ],
+   "exclude": [
+    "Kunsstoff",
+    "Kunststoff",
+    "Teleskop",
+    "Bodenh",
+    "Farbe"
+   ]
+  },
+  "Schaltafeln": [
+   "Schaltafel"
+  ],
+  "Schalterleisten": [
+   "Schalterleiste"
+  ],
+  "Überflurhydrant": [
+   "Überflurhydrant"
+  ],
+  "Scherbolzen": [
+   "Scherbolzen"
+  ],
+  "Magnetheber": [
+   "Magnetheber"
+  ],
+  "Makadam": [
+   "Makadam"
+  ],
+  "Hausanschlussschieber": [
+   "Hausanschl.-Schieber",
+   "Hausanschl.Schieber",
+   "Hausanschluss-Schieber",
+   "Hausanschlussschieber",
+   "Hausanschl. Schieber"
+  ],
+  "Epoxy": [
+   "Epoxy"
+  ],
+  "Schotter": [
+   "Schotter"
+  ],
+  "Außenreiniger": [
+   "Außenreiniger"
+  ],
+  "Rundbürste": [
+   "Rundbürste"
+  ],
+  "Sachaufwand": [
+   "Sachaufwand"
+  ],
+  "Spannschlösser": [
+   "Spannschl"
+  ],
+  "Filme": [
+   "Film ",
+   "Filme "
+  ],
+  "Fineliner": [
+   "Fineliner"
+  ],
+  "Spielrasen": [
+   "Spielrasen"
+  ],
+  "Synoflex-Verbinder": [
+   "Synoflex-Verbinder"
+  ],
+  "Rattenbekämpfung": [
+   "Rattenbekämpfung"
+  ],
+  "Kränze": [
+   "Adventkranz",
+   "Kränze"
+  ],
+  "Wannenleuchte": [
+   "Wannenleuchte"
+  ],
+  "Waschmittel": [
+   "Waschlotion",
+   "Waschm"
+  ],
+  "Waschpulver": [
+   "Waschpulver"
+  ],
+  "Wasserpumpenzange": [
+   "Wasserpumpenzange"
+  ],
+  "Wasserwaagen": [
+   "Wasserwaage"
+  ],
+  "Schulunterrichtsgesetz": [
+   "Schulunterrichtsgesetz",
+   "Schulunterr.Gesetz"
+  ],
+  "Computermonitor": [
+   "Monitor 24"
+  ],
+  "Fahnen": [
+   "Fahnen"
+  ],
+  "Fahrradständer": [
+   "Fahrradständer"
+  ],
+  "Gewebeband": [
+   "Gewebeband",
+   "Gewebebänd"
+  ],
+  "Gießkanne": [
+   "Gießkanne"
+  ],
+  "Dämmerungsschalter": [
+   "Dämmerungsschalter",
+   "Dämmerungs-"
+  ],
+  "Toilettenbürsten": [
+   "Toilettenbürsten"
+  ],
+  "Bürostuhl": [
+   "Bürostuhl",
+   "Bürostühle",
+   "Drehstuhl"
+  ],
+  "Dämmplatten": [
+   "Dämmplatten",
+   "Dämmpl"
+  ],
+  "Lärchenpfähle": [
+   "Lärchenstempel"
+  ],
+  "Reparaturdichtsatz": [
+   "Reparaturdicht"
+  ],
+  "Reparaturkupplung": [
+   "Reparaturkupplung"
+  ],
+  "Richtllinien": [
+   "Richtllinien"
+  ],
+  "Rillenkugellager": [
+   "Rillenkugellager"
+  ],
+  "Verbandsmaterial": [
+   "Verbandsmaterial"
+  ],
+  "Erste-Hilfe Kästen": [
+   "Erse-Hilfe",
+   "Erste-Hilfe"
+  ],
+  "Vergaser": [
+   "Vergaser"
+  ],
+  "Drahtstifte": [
+   "Drahtstifte"
+  ],
+  "Papier und Pappe": [
+   "Kopierpapier",
+   "Zeugnis-Untergrundpapier",
+   "Trennblätter",
+   "Seiten, A4",
+   "Karton",
+   "karton"
+  ],
+  "AdBlue": [
+   "AdBlue",
+   "Add blu"
+  ],
+  "Bleich- und Oxidationsmittel": [
+   "Bleich- u. Oxidationsmittel",
+   "Bleich- und Oxidationsmittel",
+   "Bleich-u. Oxidationsmittel",
+   "Bleich-und Oxidationsmittel"
+  ]
+ }
+}

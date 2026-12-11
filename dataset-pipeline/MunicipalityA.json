@@ -1,0 +1,820 @@
+{
+ "table": "MunicipalityA.xlsx",
+ "dateformat": "%m.%d.%Y",
+ "visualizepalette": "Reds_d",
+ "outputcolumns": [
+  "Rechnung Brutto"
+ ],
+ "columns": {
+  "Date": "Buchungsdatum",
+  "Year": "Jahr",
+  "Cost": "Rechnung Brutto",
+  "Products": "Text",
+  "SplitColumn": "Postbezeichnung",
+  "Quantity": "Menge (in Gramm)"
+ },
+ "anonymise": {
+  "columns": [
+   "Text"
+  ],
+  "drop_columns": [
+   "Name"
+  ]
+ },
+ "context_columns": [
+  "Ansatzbezeichnung",
+  "Postbezeichnung"
+ ],
+ "splits": {
+  "Treibstoffe": [
+   "Treibstoffe"
+  ],
+  "Gebrauchsgüter": [
+   "Geringwertige Wirtschaftsgüter"
+  ],
+  "Verbrauchsgüter": [
+   "Chemische u.sonst.artverwandte Mittel",
+   "Reinigungsmittel"
+  ]
+ },
+ "WarenTypen": {
+  "Treibstoffe": [
+   "Benzin und Diesel"
+  ],
+  "Gebrauchsgüter": [
+   "Bücher",
+   "Gabelhubwagen",
+   "Einsatzbluse",
+   "Natriumdampflampe",
+   "Abdeckband",
+   "Namensstreifen",
+   "Akkus",
+   "Eimer",
+   "Gußeisen, Schachtabdeckung",
+   "Einbaugarnitur",
+   "Klarsichthüllen",
+   "Ordner, Hüllen und Hefter",
+   "PE Rohr",
+   "Stahldrahtseil",
+   "Stahlstifte",
+   "Starkstromkabel",
+   "Steckdosen",
+   "Computermäuse",
+   "Mausefalle",
+   "Medaillen",
+   "Messer",
+   "Laminiergerät",
+   "Bohrer",
+   "Schilder",
+   "Schlauchwagen",
+   "Feuerwehrhelm",
+   "Schläuche",
+   "Schraubdreher",
+   "Schraubhaken",
+   "Rohrkupplung",
+   "Rücksäcke",
+   "Pinsel",
+   "PVC-Artikel",
+   "Rapidglied",
+   "Rasenmäher",
+   "Rechen",
+   "Besen",
+   "Regale",
+   "Bilderrahmen",
+   "Diamantscheibe",
+   "Jacken",
+   "Schutzplanen",
+   "Schwimmerschalter",
+   "Aluschaufel",
+   "Kabelbinder",
+   "Karabiner",
+   "Kindergartenbox",
+   "Schlüssel",
+   "Schneeschieber",
+   "Rasteranbauleuchte",
+   "Schneestangen",
+   "Schaltafeln",
+   "Schalterleisten",
+   "Schaufeln",
+   "Trockensauger",
+   "Überflurhydrant",
+   "Luftfilter",
+   "Magnetheber",
+   "Mähfaden",
+   "Hausanschlussschieber",
+   "Schotter",
+   "Stiefel",
+   "Rundbürste",
+   "Sicherungen",
+   "Spannschlösser",
+   "Absperrungen",
+   "Sägekette, Sägeblätter",
+   "Filme",
+   "Flansch",
+   "Flipchart",
+   "Sperrschelle",
+   "Spielrasen",
+   "Synoflex-Verbinder",
+   "Zylinder",
+   "Zurrgurte",
+   "Abfallsammelkorb",
+   "Vorhangschlösser",
+   "Wannenleuchte",
+   "Wasserpumpenzange",
+   "Wasserwaagen",
+   "Sicherheitsschuhe",
+   "Schulunterrichtsgesetz",
+   "Computermonitor",
+   "Falthandtücher",
+   "Fahnen",
+   "Fahrradständer",
+   "Gießkanne",
+   "Axt",
+   "Arbeitshandschuhe",
+   "USB-Sticks",
+   "Arbeitshose",
+   "Dämmerungsschalter",
+   "Toilettenbürsten",
+   "Bürostuhl",
+   "Wickelrucksäcke",
+   "Schneeketten",
+   "Dämmplatten",
+   "Lärchenpfähle",
+   "Stempel",
+   "Stempelkissen",
+   "Reparaturkupplung",
+   "Reparaturschellen",
+   "Richtllinien",
+   "Rillenkugellager",
+   "Vergaser",
+   "Verkehrsspiegel",
+   "Reifen"
+  ],
+  "Verbrauchsgüter": [
+   "Kreide",
+   "Gutscheine",
+   "Drahtstifte",
+   "Etiketten",
+   "Reparaturdichtsatz",
+   "Erste-Hilfe Kästen",
+   "Gewebeband",
+   "Verbandsmaterial",
+   "Reinigungsmittel",
+   "AdBlue",
+   "Dübel",
+   "Handwaschpaste",
+   "Toner",
+   "Druckerpatronen",
+   "Batterien",
+   "Kreppband",
+   "Epoxy",
+   "Kränze",
+   "Lebensmittel",
+   "Warnband",
+   "Fineliner",
+   "Rattenbekämpfung",
+   "Silikon",
+   "Waschmittel",
+   "Waschpulver",
+   "Sprühseife",
+   "Sachaufwand",
+   "Entkalker",
+   "Außenreiniger",
+   "Makadam",
+   "Luftballons",
+   "Glasreiniger",
+   "Scherbolzen",
+   "Beton",
+   "Reaktivperlen",
+   "Mikrofasertücher",
+   "Miete Spender",
+   "Austausch",
+   "Weihnachtskarten",
+   "Kerzen",
+   "Visitenkarten",
+   "Vliesfiltertüten",
+   "Aluminiumchlorid",
+   "Anzünder",
+   "Montagekleber",
+   "Sicherheitskleber",
+   "Ameisenbekämpfung",
+   "Klebstoff",
+   "Zeugnis-Untergrundpapier",
+   "Geschenke",
+   "Geschirrspülmittel",
+   "Genol",
+   "Einweghandschuhe",
+   "Bastelmaterial",
+   "Div. f. Gratulationen",
+   "Auftausalz",
+   "Portogeb",
+   "HeizOel",
+   "MotorOel",
+   "Styroporsäcke",
+   "Strohballen",
+   "Öl",
+   "Toilettenpapier",
+   "Müllsäcke",
+   "Novasol",
+   "Injektionsmörtel",
+   "Isolierband",
+   "Edding",
+   "Spray",
+   "Papierfilter",
+   "Allzweckreiniger",
+   "Klebeband",
+   "Klebefilz",
+   "Klebespachtel",
+   "Kuverts",
+   "Laminierhüllen",
+   "Holzschutz",
+   "Holzleim",
+   "Flockungsmittel",
+   "Abflussreiniger",
+   "Abo",
+   "Abreißblock",
+   "Absperrband",
+   "Bio-Abfallbeutel",
+   "Schrauben",
+   "Rückleitg",
+   "Pellets",
+   "Splitt",
+   "Dünger",
+   "Plakate",
+   "Polyfix Schnell-Zement-Mörtel",
+   "Putzpapier",
+   "Div.f.Alltagsbetrieb",
+   "Papier und Pappe",
+   "Briefpapier",
+   "Broschüren, Flyer",
+   "Korofin",
+   "Desinfektionsmittel",
+   "Fotokarton",
+   "Frostkoffer",
+   "Frostschaden",
+   "Frostschutzmittel",
+   "Plastikfolien",
+   "Küvettentests"
+  ]
+ },
+ "replace": {
+  "Text": {
+   "Besen": [
+    "Besen"
+   ],
+   "Regale": [
+    "Regal"
+   ],
+   "Bilderrahmen": [
+    "Bilderrahmen"
+   ],
+   "Druckerpatronen": [
+    "Druckerpatrone",
+    "Tintenpatrone"
+   ],
+   "Broschüren, Flyer": [
+    "broschüre",
+    "Broschüre",
+    "Flyer",
+    "flyer",
+    "Verordnungsblätter",
+    "Flugblätter",
+    "Visitenkarten",
+    "Veranstaltungskalender"
+   ],
+   "Fotokarton": [
+    "Fotokarton"
+   ],
+   "Frostschutzmittel": [
+    "Frostschutzmittel"
+   ],
+   "Plastikfolien": [
+    "Folie"
+   ],
+   "Diamantscheibe": [
+    "Diamantscheibe",
+    "Diamanttrennscheibe"
+   ],
+   "Jacken": [
+    "Schutzjacken",
+    "Jacke",
+    "Schutzbekleidung",
+    "Dienstbekleidung"
+   ],
+   "Kabelbinder": [
+    "Kabelbinder"
+   ],
+   "Karabiner": [
+    "Karabiner"
+   ],
+   "Kerzen": [
+    "Kerzen",
+    "Teelichter"
+   ],
+   "Schlüssel": [
+    "Schlüssel "
+   ],
+   "Schneeschieber": [
+    "Schneeschieber"
+   ],
+   "Schneeketten": [
+    "Schneeketten"
+   ],
+   "Austausch": [
+    "Austausch"
+   ],
+   "Weihnachtskarten": [
+    "Weihnachtskarten",
+    "Weihn.Karten"
+   ],
+   "Mikrofasertücher": [
+    "Mikrofasert",
+    "Mikrofasermopp"
+   ],
+   "Beton": [
+    "Beton"
+   ],
+   "Schaufeln": [
+    "Schaufeln"
+   ],
+   "Trockensauger": [
+    "Trockensauger"
+   ],
+   "Glasreiniger": [
+    "Glasreiniger",
+    "Scheibenklar"
+   ],
+   "Luftballons": [
+    "Luftballo"
+   ],
+   "Luftfilter": [
+    "Luftfilter"
+   ],
+   "Kreide": [
+    "Kreide",
+    "Tafelkreiden",
+    "kreiden"
+   ],
+   "Mähfaden": [
+    "Mähfaden"
+   ],
+   "Entkalker": [
+    "Entkalker"
+   ],
+   "Schuhe": {
+    "variants": [
+     "Stiefel",
+     "stiefel"
+    ],
+    "weak_variants": [
+     "Schuhe"
+    ],
+    "exclude": [
+     "handschuh"
+    ]
+   },
+   "Sicherungen": [
+    "Sicherung"
+   ],
+   "Silikon": [
+    "Silikon"
+   ],
+   "Absperrungen": [
+    "Sperrpfosten",
+    "Absperrgitter",
+    "Absperrkette",
+    "Baustellengitter"
+   ],
+   "Sägekette, Sägeblätter": [
+    "Sägekette",
+    "Sägeblätter"
+   ],
+   "Flansch": [
+    "Flansch"
+   ],
+   "Flipchart": [
+    "Flipchart"
+   ],
+   "Sperrschelle": [
+    "Sperrschelle"
+   ],
+   "Sprühseife": [
+    "Sprühseife",
+    "Schaumseife",
+    "Fl Seife",
+    "Seifenspender"
+   ],
+   "Wickelrucksäcke": [
+    "Wickelrucksäcke"
+   ],
+   "Zylinder": [
+    "Zylinder"
+   ],
+   "Zurrgurte": [
+    "Zurrgurt"
+   ],
+   "Abfallsammelkorb": [
+    "Abfalleimer",
+    "Mülleimer",
+    "Abfallbehälter",
+    "Abfallsammelk"
+   ],
+   "Batterien": [
+    "Batterie",
+    "BATTERIE"
+   ],
+   "Lebensmittel": [
+    "Äpfel",
+    "Kuchen",
+    "Brot",
+    "Butter",
+    "Lebensmittel",
+    "Essen",
+    "Getränke",
+    "Krapfen",
+    "Mineralwasser",
+    "Pfeffer",
+    "Zucker",
+    "Schulobst",
+    "Gemüse",
+    "Semmel",
+    "Vollmilch"
+   ],
+   "Vorhangschlösser": [
+    "Vorhangschl"
+   ],
+   "Warnband": [
+    "Warnband"
+   ],
+   "Sicherheitsschuhe": [
+    "Sicherheitsschuhe"
+   ],
+   "Kreppband": [
+    "Kreppband"
+   ],
+   "Falthandtücher": [
+    "Falthandt",
+    "Papierhandt",
+    "Rollen Handt"
+   ],
+   "Handwaschpaste": [
+    "Handwaschpaste"
+   ],
+   "Reifen": [
+    "Reifen"
+   ],
+   "Etiketten": [
+    "Etiketten",
+    "Etikettierung",
+    "Aufkleber",
+    "aufkleber",
+    "Heftstreifen",
+    "Namensstreifen",
+    "Helmstreifen"
+   ],
+   "Arbeitshandschuhe": [
+    "Arbeitshandschuhe",
+    "Arb.Handschuhe,",
+    "Arbeithndschuhe"
+   ],
+   "USB-Sticks": [
+    "USB-Stick",
+    "USB Stick"
+   ],
+   "Arbeitshose": [
+    "Arbeitshose",
+    "Einsatzhose",
+    "Schutzhose",
+    "ARBEITSHOSE",
+    "Arbeitsjea",
+    "Diensthos",
+    "CARGOHOSEN",
+    "Bundhose",
+    "Uniformhose",
+    "Hose"
+   ],
+   "Toner": [
+    "Toner"
+   ],
+   "Druckschläuche": [
+    "Druckschl",
+    "FW-Schlauch"
+   ],
+   "Reinigungsmittel": [
+    "Reinigungsmittel",
+    "Reinig.Mittel",
+    "Reiniger",
+    "Reinigungspulver",
+    "Allzweckreiniger",
+    "Bodenreiniger",
+    "Abflussreiniger",
+    "Glasreiniger",
+    "Scheibenklar",
+    "Außenreiniger"
+   ],
+   "Axt": [
+    "Axt",
+    "axt"
+   ],
+   "CD-Roms": [
+    " CD",
+    "CD´s",
+    "CD-",
+    "CD ",
+    "-CD"
+   ],
+   "Reparaturschellen": [
+    "Reparaturschelle"
+   ],
+   "Verkehrsspiegel": [
+    "Verkehrsspiegel"
+   ],
+   "Dübel": [
+    "Dübel"
+   ],
+   "Benzin und Diesel": [
+    "Diesel",
+    "Diesel, Super",
+    "Super, Diesel",
+    "Super",
+    "Suuper",
+    "Treibstoff",
+    "Taktgemisch",
+    "Fuel XP",
+    "Gemisch",
+    "Motorsägensprit",
+    "Benzin",
+    "DIESEL",
+    "BENZIN"
+   ],
+   "Handschuhe": {
+    "variants": [],
+    "weak_variants": [
+     "handschuh"
+    ],
+    "exclude": [
+     "einweg",
+     "nitril"
+    ]
+   }
+  },
+  "Postbezeichnung": {
+   "Treibstoff": [
+    "Treibstoffe",
+    "Brennstoffe"
+   ],
+   "Wirtschaftsgüter": [
+    "Wirtschaftsgüter"
+   ],
+   "Verbrauchsgüter": [
+    "Büromittel",
+    "Handarbeitsmaterial",
+    "Lebensmittel",
+    "Handarbeitsmittel",
+    "verbrauch",
+    "Chemische",
+    "Verbrauchsgüter",
+    "Reinigungsmittel",
+    "Schleifmittel",
+    "Schmiermittel"
+   ],
+   "Gebrauchsgüter": [
+    "Druckwerke",
+    "Lernmittel"
+   ]
+  }
+ },
+ "replace_order": {
+  "Text": [
+   "Wasserzähler",
+   "Armaturen",
+   "LED-Leuchtmittel",
+   "Bewegungsmelder",
+   "Geschirrspüler",
+   "Gutscheine",
+   "Montagekleber",
+   "Sicherheitskleber",
+   "Feuerwehrhelm",
+   "Klebstoff",
+   "Stempel",
+   "Stempelkissen",
+   "Bücher",
+   "Gabelhubwagen",
+   "Desinfektionsmittel",
+   "Geschenke",
+   "Geschirrspülmittel",
+   "Genol",
+   "Einsatzbluse",
+   "Einweghandschuhe",
+   "Handschuhe",
+   "Bastelmaterial",
+   "Zierpflanzen",
+   "Erde",
+   "Mulch",
+   "Rasensamen",
+   "Div. f. Gratulationen",
+   "Bleichmittel",
+   "Auftausalz",
+   "Portogeb.",
+   "HeizOel",
+   "MotorOel",
+   "Styroporsäcke",
+   "Strohballen",
+   "Toilettenpapier",
+   "Müllsäcke",
+   "Novasol",
+   "Natriumdampflampe",
+   "Abdeckband",
+   "Akkus",
+   "Injektionsmörtel",
+   "Isolierband",
+   "Edding",
+   "Eimer",
+   "Einbaugarnitur",
+   "Klarsichthüllen",
+   "Ordner, Hüllen und Hefter",
+   "PE Rohr",
+   "Markierspray",
+   "Stahldrahtseil",
+   "Stahlseil",
+   "Stahlstifte",
+   "Starkstromkabel",
+   "Steckdosen",
+   "Stecker",
+   "Papierfilter",
+   "Computermäuse",
+   "Mausefalle",
+   "Medaillen",
+   "Messer",
+   "Reinigungsmittel",
+   "Allzweckreiniger",
+   "Klebeband",
+   "Klebefilz",
+   "Klebespachtel",
+   "Kuverts",
+   "Laminierhüllen",
+   "Laminiergerät",
+   "Bohrer",
+   "Holzschutz",
+   "Holzleim",
+   "Flockungsmittel",
+   "Polyaluminiumchlorid",
+   "Eisen-II-chlorid",
+   "Abflussreiniger",
+   "Abo",
+   "Abreißblock",
+   "Absperrband",
+   "Schilder",
+   "Schlauchwagen",
+   "Schläuche",
+   "Bio-Abfallbeutel",
+   "Schraubdreher",
+   "Gußeisen, Schachtabdeckung",
+   "Schraubhaken",
+   "Schrauben",
+   "Rohrkupplung",
+   "Rückleitg",
+   "Rücksäcke",
+   "Pellets",
+   "Splitt",
+   "Dünger",
+   "Pinsel",
+   "Plakate",
+   "Polyfix Schnell-Zement-Mörtel",
+   "Putzpapier",
+   "PVC-Artikel",
+   "Div.f.Alltagsbetrieb",
+   "Rapidglied",
+   "Rasenmäher",
+   "Rechen",
+   "Besen",
+   "Regale",
+   "Bilderrahmen",
+   "Druckerpatronen",
+   "Papier und Pappe",
+   "Briefpapier",
+   "Broschüren, Flyer",
+   "Korofin",
+   "Fotokarton",
+   "Frostkoffer",
+   "Frostschaden",
+   "Frostschutzmittel",
+   "Plastikfolien",
+   "Diamantscheibe",
+   "Küvettentests",
+   "Jacken",
+   "Schutzplanen",
+   "Schwimmerschalter",
+   "Aluschaufel",
+   "Kabelbinder",
+   "Karabiner",
+   "Kindergartenbox",
+   "Vignetten",
+   "Kerzen",
+   "Visitenkarten",
+   "Vliesfiltertüten",
+   "Ameisenbekämpfung",
+   "Schlüssel",
+   "Anzünder",
+   "Schneeschieber",
+   "Schneeketten",
+   "Austausch",
+   "Miete Spender",
+   "Weihnachtskarten",
+   "Mikrofasertücher",
+   "Rasteranbauleuchte",
+   "Straßenmarkierfarbe",
+   "Kunststoff-Schneestangen",
+   "Schneestangen-Bodenhülsen",
+   "Farbe f. Schneestangen",
+   "Schneestangen",
+   "Beton",
+   "Schaltafeln",
+   "Schalterleisten",
+   "Schaufeln",
+   "Trockensauger",
+   "Überflurhydrant",
+   "Glasreiniger",
+   "Scherbolzen",
+   "Luftballons",
+   "Luftfilter",
+   "Kreide",
+   "Magnetheber",
+   "Mähfaden",
+   "Makadam",
+   "Hausanschlussschieber",
+   "Epoxy",
+   "Entkalker",
+   "Schotter",
+   "Schuhe",
+   "Außenreiniger",
+   "Rundbürste",
+   "Sachaufwand",
+   "Sicherungen",
+   "Silikon",
+   "Spannschlösser",
+   "Absperrungen",
+   "Sägekette, Sägeblätter",
+   "Filme",
+   "Fineliner",
+   "Flansch",
+   "Flipchart",
+   "Sperrschelle",
+   "Sprühseife",
+   "Wickelrucksäcke",
+   "Spielrasen",
+   "Synoflex-Verbinder",
+   "Zylinder",
+   "Zurrgurte",
+   "Rattenbekämpfung",
+   "Abfallsammelkorb",
+   "Batterien",
+   "AdBlue",
+   "Kränze",
+   "Lebensmittel",
+   "Vorhangschlösser",
+   "Wannenleuchte",
+   "Warnband",
+   "Waschmittel",
+   "Waschpulver",
+   "Wasserpumpenzange",
+   "Wasserwaagen",
+   "Sicherheitsschuhe",
+   "Schulunterrichtsgesetz",
+   "Computermonitor",
+   "Kreppband",
+   "Falthandtücher",
+   "Fahnen",
+   "Fahrradständer",
+   "Handwaschpaste",
+   "Gewebeband",
+   "Gießkanne",
+   "Reifen",
+   "Etiketten",
+   "Arbeitshandschuhe",
+   "USB-Sticks",
+   "Arbeitshose",
+   "Dämmerungsschalter",
+   "Toner",
+   "Druckschläuche",
+   "Toilettenbürsten",
+   "Bürostuhl",
+   "Dämmplatten",
+   "Lärchenpfähle",
+   "Axt",
+   "CD-Roms",
+   "Reparaturdichtsatz",
+   "Reparaturkupplung",
+   "Reparaturschellen",
+   "Richtllinien",
+   "Rillenkugellager",
+   "Verbandsmaterial",
+   "Erste-Hilfe Kästen",
+   "Vergaser",
+   "Drahtstifte",
+   "Verkehrsspiegel",
+   "Dübel",
+   "Benzin und Diesel"
+  ]
+ }
+}

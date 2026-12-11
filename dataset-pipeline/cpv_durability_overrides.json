@@ -1,0 +1,145 @@
+{
+  "_comment": "based on author decisions, applied ON TOP of cpv_durability.json Curated by Robert Sposato, 2026-08-27.",
+  "entries": {
+    "38421100-3": {
+      "durability": "capital_good",
+      "label": "Wasserzähler",
+      "note": "installed water meters, replaced on a multi-year cycle"
+    },
+    "31712341-2": {
+      "durability": "capital_good",
+      "label": "Leuchtdioden",
+      "note": "LED street and building lighting; 10+ year service life, procured as infrastructure"
+    },
+    "18143000-3": {
+      "durability": "capital_good",
+      "label": "Schutzkleidung",
+      "note": "protective equipment, consistent with WarenTypen (Einsatzbluse, Feuerwehrhelm = Gebrauchsgüter)"
+    },
+    "44531510-9": {
+      "durability": "consumable",
+      "label": "Bolzen und Schrauben",
+      "note": "resolves the seed conflict schraubhaken=capital vs schrauben=consumable; fasteners are consumed in use"
+    },
+    "34312500-2": {
+      "durability": "consumable",
+      "label": "Dichtungen",
+      "note": "seals and gaskets are wear parts on a routine replacement cycle"
+    },
+    "30199792-8": {
+      "durability": "consumable",
+      "label": "Kalender",
+      "note": "printed matter, reprinted annually"
+    },
+    "38000000-5": {
+      "durability": "capital_good",
+      "label": "Laborgeräte, optische Geräte und Präzisionsgeräte",
+      "note": "laboratory instruments"
+    },
+    "42130000-9": {
+      "durability": "capital_good",
+      "label": "Leitungsventile, Hähne, Rohrarmaturen",
+      "note": "installed plumbing fittings"
+    },
+    "33763000-6": {
+      "durability": "consumable",
+      "label": "Papierhandtücher",
+      "note": "single use"
+    },
+    "34350000-5": {
+      "durability": "capital_good",
+      "label": "Reifen für Normalbeanspruchung und Hochleistung",
+      "note": "tyres last long enough to count as durable; consistent with WarenTypen reifen=Gebrauchsgüter"
+    },
+    "44321000-6": {
+      "durability": "capital_good",
+      "label": "Kabel",
+      "note": "spend dominated by buried and in-wall cabling (erdkabel kupfer); patch leads are the minority"
+    },
+    "24931220-7": {
+      "durability": "consumable",
+      "label": "Fixiermittel",
+      "note": "process chemicals, consumed in use"
+    },
+    "41110000-3": {
+      "durability": "consumable",
+      "label": "Trinkwasser",
+      "note": "consumed"
+    },
+    "34928410-5": {
+      "durability": "capital_good",
+      "label": "Leitpfosten",
+      "note": "road furniture, installed for years"
+    },
+    "18310000-5": {
+      "durability": "capital_good",
+      "label": "Unterwäsche",
+      "note": "Säuglingswäschepakete (infant clothing given to new parents). Classified by durability like all other clothing here (Schutzkleidung, Dienstbekleidung, Hosen): multi-use textile, not single-use."
+    },
+    "18300000-2": {
+      "durability": "capital_good",
+      "label": "Kleidung",
+      "note": "Dienstbekleidung, consistent with WarenTypen jacken/schutzbekleidung = Gebrauchsgüter"
+    },
+    "30232100-5": {
+      "durability": "capital_good",
+      "label": "Drucker und Plotter",
+      "note": "office equipment"
+    },
+    "44220000-8": {
+      "durability": "capital_good",
+      "label": "Material für Bautischlerarbeiten",
+      "note": "Joinery (doors, frames, fitted timber) creates a durable fitting; other than mere Baustoffe"
+    },
+    "44190000-8": {
+      "durability": "consumable",
+      "label": "Verschiedene Baustoffe",
+      "note": "loose sand, mortar and fill are consumed in building; split from Bautischlerarbeiten"
+    },
+    "22462000-6": {
+      "durability": "capital_good",
+      "label": "Werbeschriften",
+      "note": "99% of this code's spend is a single item, Schrift 'Frohe Weihnachten' (EUR 3,071) - Christmas lettering re-hung every year, so durable. NB two misfiles sit here: a book (Florian Illies, EUR 21) and Aufschrift Brandmeister (EUR 15); both negligible but they show the code is not clean."
+    },
+    "44313100-8": {
+      "durability": "capital_good",
+      "label": "Drahtgitter",
+      "note": "Gitterrost / Einlaufgitter: installed grates"
+    },
+    "18234000-8": {
+      "durability": "capital_good",
+      "label": "Hosen",
+      "note": "workwear, consistent with the Dienstbekleidung treatment above"
+    },
+    "18424000-7": {
+      "durability": "capital_good",
+      "label": "Handschuhe",
+      "note": "Reusable protective gloves only (Schutzhandschuhe, ESKA Jupiter f. ATS-Träger). Matches the municipalities' own WarenTypen split, which already distinguished Arbeitshandschuhe=Gebrauchsgüter from Einweghandschuhe=Verbrauchsgüter. Disposables sit on their own code 18424300-0 and stay consumable, so nothing is swept in here. An earlier draft called this consumable; corrected 2026-08-27."
+    },
+    "37431000-8": {
+      "durability": "capital_good",
+      "label": "Boxringe [MISLABELLED - actually Schachtringe]",
+      "note": "CLASSIFIER BUG: CPV 37431000-8 is 'boxing rings'; the classifier matched Schachtring (manhole ring). Durability is right either way, but the label is wrong in every exported table - needs a seed entry pointing Schachtring at a concrete/manhole code."
+    },
+    "14212120-7": {
+      "durability": "consumable",
+      "label": "Kies",
+      "note": "gravel, spread and consumed"
+    },
+    "19513200-7": {
+      "durability": "consumable",
+      "label": "Klebeband aus gummiertem Gewebe",
+      "note": "resolves the seed conflict abdeckband=capital vs gewebeband=consumable; tape is consumed"
+    },
+    "30197120-3": {
+      "durability": "consumable",
+      "label": "Stifte",
+      "note": "resolves the seed conflict stahlstifte=capital vs edding/drahtstifte=consumable. NB the German 'Stifte' collapses pens and steel pins into one CPV code; both are consumables so durability is safe, but the category is mixed."
+    },
+    "14820000-5": {
+      "durability": "consumable",
+      "label": "Glas",
+      "note": "mass is road-marking glass beads, consumed in use (N2/L4); a few durable glass items (bus-shelter pane, door, cue, mirror glass) are under 0.05 t"
+    }
+  }
+}

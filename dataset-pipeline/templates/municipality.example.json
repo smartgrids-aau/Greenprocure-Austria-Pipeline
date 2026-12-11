@@ -1,0 +1,29 @@
+{
+  "table": "MunicipalityX.xlsx",
+  "dateformat": "%m.%d.%Y",
+  "columns": {
+    "Date": "Buchungsdatum",
+    "Year": "Jahr",
+    "Cost": "Soll Netto",
+    "Products": "Text",
+    "Quantity": "Menge (in Gramm)"
+  },
+  "WarenTypen": {
+    "Gebrauchsgüter": ["term_0001", "term_0002"],
+    "Verbrauchsgüter": ["term_0003", "term_0004"],
+    "Treibstoffe": ["term_0005"]
+  },
+  "replace": {
+    "Text": {
+      "category_0001": ["variant_0001", "variant_0002"],
+      "category_0002": {
+        "variants": ["variant_0003"],
+        "weak_variants": ["variant_0004"],
+        "exclude": ["variant_0005"]
+      }
+    }
+  },
+  "replace_order": {
+    "Text": ["category_0001", "category_0002"]
+  }
+}

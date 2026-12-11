@@ -1,0 +1,44 @@
+{
+  "_comment": "CPV code -> durability (capital_good | consumable), read by pipeline/item_type.py and written by tools/durability_curator.py. Example entries only.",
+  "_generated": "YYYY-MM-DDTHH:MM:SS",
+  "entries": {
+    "03114100-4": {
+      "durability": "consumable",
+      "label": "Stroh",
+      "source": "seed:warentypen",
+      "evidence": [
+        "term_0001",
+        "term_0002"
+      ]
+    },
+    "03222311-6": {
+      "durability": "consumable",
+      "label": "Korinthen",
+      "source": "seed:warentypen",
+      "evidence": [
+        "term_0001",
+        "term_0002"
+      ]
+    },
+    "03000000-1": {
+      "durability": "consumable",
+      "label": "Landwirtschaftliche Erzeugnisse des Pflanzenbaus und der Tierhaltung sowie Fischerei-, Forst- und zugehörige Erzeugnisse",
+      "source": "llm:draft",
+      "confidence": 0.9,
+      "reason": "short model rationale"
+    },
+    "03100000-2": {
+      "durability": "consumable",
+      "label": "Landwirtschafts- und Gartenbauerzeugnisse",
+      "source": "llm:draft",
+      "confidence": 0.9,
+      "reason": "short model rationale"
+    },
+    "03410000-7": {
+      "durability": "consumable",
+      "label": "Holz",
+      "source": "human:curated",
+      "reviewed": "YYYY-MM-DD"
+    }
+  }
+}
